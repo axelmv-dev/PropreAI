@@ -1,0 +1,7 @@
+.env
+.env.*
+.db-password
+node_modules/
+target/
+uploads/
+.output/
